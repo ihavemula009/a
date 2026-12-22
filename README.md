@@ -68,7 +68,17 @@ Posting **TC 977** alone does not change the tax liability—watch for an adjust
 
 **977 (received/routed)** $\rightarrow$ **290/291 (tax changed or abated)** $\rightarrow$ **846 (refund out)** (if overpaid).
 
+Good catch—**TC 976** (duplicate return) and **TC 971 with review Action Codes** (such as **AC 044** for CP05/CP05A review notices) were left out of the short arrow chain.
 
+Here is the fuller amended-return arrow chain with those included:
+
+**977 (amended return) + 971 (routed/notice) [+ 976 (duplicate return)]** $\rightarrow$ **[570 (hold) + 971 review/AC 044]** $\rightarrow$ **290/291 (tax added/abated) or 300/301 (exam change)** $\rightarrow$ **[610/670 (payment)] / [846 (refund out)]**
+
+### What Those Extra Pieces Mean in the Chain
+
+* **971 with 977:** Logs routing or notice handling when the amended return posts (often with routing Action Codes like **AC 010** or **AC 012–015**).
+* **976:** Flags a duplicate return when another return posts for a period that already has a return on file.
+* **570 + 971 (review/AC 044):** Shows a processing or review hold paired with a review notice (such as CP05 / CP05A).
 
 ### Quick Tip on TC 716
 
