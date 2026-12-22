@@ -48,7 +48,7 @@
     - $\rightarrow$ 971 (adjustment notice, e.g., CP21)
     - $\rightarrow$ **[610/670 (payment)] / [846 (refund out)]**
 
-### **Automated Underreporter (`AUR`)
+### Automated Underreporter (`AUR`)
 - **922 / 971 (AUR flag or notice, e.g., AC 089 / -F freeze)**
 - $\rightarrow$ **[570 (hold/pause)]** + 971 (notice/action)
 - $\rightarrow$ **290 (tax added) / 300 (exam tax added)** or **571 / 291 (hold released / tax abated)**
