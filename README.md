@@ -3,10 +3,6 @@
     - 610: with Return  // 611 - Reversal of a bounced
     - 660: Estimated    // 661
     - 670: Subsequent   // 671
-||with Return |Estimated |Subsequent|
-|---    |---         |---       | ---|
-|    **Payment**  |**610**         |(**660**       |**670**)|
-|Reversal of a bounced|661       |661      |671|
 
 ### Penalty & Interest
 - **Debit:** the charge, **Credit**: cancelation/abatement if you get wavied
