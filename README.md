@@ -72,7 +72,10 @@ Good catch—**TC 976** (duplicate return) and **TC 971 with review Action Codes
 
 Here is the fuller amended-return arrow chain with those included:
 
-**977 (amended return) + 971 (routed/notice) [+ 976 (duplicate return)]** $\rightarrow$ **[570 (hold) + 971 review/AC 044]** $\rightarrow$ **290/291 (tax added/abated) or 300/301 (exam change)** $\rightarrow$ **[610/670 (payment)] / [846 (refund out)]**
+**977 (amended return) + 971 (routed/notice) [+ 976 (duplicate return)]** 
+$\rightarrow$ **[570 (hold) + 971 review/AC 044]** 
+$\rightarrow$ **290/291 (tax added/abated) or 300/301 (exam change)** 
+$\rightarrow$ **[610/670 (payment)] / [846 (refund out)]**
 
 ### What Those Extra Pieces Mean in the Chain
 
