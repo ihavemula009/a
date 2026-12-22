@@ -53,10 +53,35 @@
 - $\rightarrow$ **[570 (hold/pause)]** + 971 (notice/action)
 - $\rightarrow$ **290 (tax added) / 300 (exam tax added)** or **571 / 291 (hold released / tax abated)**
 
-### How to Read It Fast
 
-* **922 / 971 first:** Signals AUR activity, a notice, or an AUR freeze marker (such as **AC 089** with the **`-F`** freeze).
-* **[570] in the middle:** Optional pause/hold while the mismatch or notice response is handled.
-* **End branch:** **290** (or **300** if exam-related) means extra tax was assessed; **571** or **291** means a hold lifted or tax was abated.
+
+
+
+
+
+
+**TC 810** is a **Refund Freeze** that blocks refunds, offsets, and credit elections on the module—typically setting the **`-E` freeze**—and stays in place until released by **TC 811**.
+
+### How TC 810 Differs from TC 570
+
+* **TC 570:** Pending liability or credit hold—often a routine processing or review pause.
+* **TC 810:** Stronger **refund freeze** placed by compliance, identity/return-integrity screening, questionable-credit review, or examination—it does not adjust the tax itself and generally does not clear on its own without **TC 811**.
+
+### What to Look for Around TC 810
+
+* **TC 811:** Reverses or releases the **TC 810** refund freeze (in whole or in part) so processing or refund release (**TC 846**) can resume if no other holds remain.
+* **TC 971 (with Action Codes / notices):** Often paired with notice or screening indicators—for example, **TC 971 AC 128** in Automated Questionable Credit (`AQC`) reviews or identity-verification / review notices.
+* **TC 420 / TC 424:** Signals examination/audit involvement when tied to a frozen credit or return.
+* **TC 922 / `-F` freeze:** Points to **Automated Underreporter (`AUR`)** activity (`922`) or the AUR freeze indicator (`-F` freeze / `AC 089`) rather than **TC 810** being an AUR-specific code.
+
+### Updated Memory Trick (With 810 / 811 Added)
+
+**810 (refund freeze)** $\rightarrow$ **[971 notice/AC or 420/424 exam]** $\rightarrow$ **811 (freeze lifted)** $\rightarrow$ **[846 (refund out)]**
+
+Keep it in your head as: **810 (refund frozen) $\rightarrow$ 811 (freeze released) $\rightarrow$ 846 (refund out)**.
+
+
+
+
 
 Keep it in your head as: **922/971 (AUR + freeze/notice) $\rightarrow$ [570 hold] $\rightarrow$ 290/300 (tax up) or 571/291 (cleared/abated)**.
