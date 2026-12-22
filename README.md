@@ -6,8 +6,9 @@
 
 ### Penalty & Interest
 - **Debit:** the charge, **Credit**: cancelation/abatement if you get wavied
+  
 | Category | Description | Assessment(Debit)/Abatement(Credit)|
-|---|---|---:|---:|
+|---|---|---|
 | Penalty | Failure to File (FTF) – Delinquency Penalty | 166/ 167 |
 | Penalty | Estimated Tax Penalty (Computer-Generated) | 176/177 |
 | Penalty | Estimated Tax Penalty (Manual/self assessed) | 170/171 |
