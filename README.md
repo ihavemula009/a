@@ -1,4 +1,8 @@
 ### Payment
+- **610 (660 - 670)**
+    - 610: with Return  // 611 - Reversal of a bounced
+    - 660: Estimated    // 661
+    - 670: Subsequent   // 671
 ||with Return |Estimated |Subsequent|
 |---    |---         |---       | ---|
 |    **Payment**  |**610**         |(**660**       |**670**)|
