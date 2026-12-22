@@ -39,6 +39,34 @@
     - 836: **Credit Elect Applied to Next Period** (overpayment elected as credit forward to next tax period)
 - **846:** **Refund of Overpayment** (refund issued)
     - 841: **Cancelled Refund / Returned Refund** (refund canceled, returned, or reversed)
+ 
+--------------------
+When an **amended return** (such as Form 1040-X) is processed on an IRS account, it typically shows up as a **sequence of codes** rather than just one code:
+
+### 1. Filing & Routing Codes (Usually Appear First)
+
+* **TC 977 (Amended Return Filed):** Shows the amended return posted to the module (any dollar figure beside it is typically a remittance received with the filing, not the tax change itself).
+* **TC 971 (Miscellaneous Action / Notice):** Often appears on the same date as **TC 977** to show the amended return or claim was routed for processing (or can pair with routing Action Codes like **AC 010** or **AC 012–015**).
+* **TC 976 (Duplicate Return):** Sometimes appears instead of or alongside **977** when a subsequent return is logged against a period that already has a return on file.
+* **Freeze / Hold Codes (such as TC 570):** May appear while the return or adjustment is held for review.
+
+### 2. Adjustment / Decision Codes (Appear After Processing)
+
+Posting **TC 977** alone does not change the tax liability—watch for an adjustment code next:
+
+* **TC 290 (Additional Tax Assessed):** Adds tax (a `$0.00` TC 290 can mean a review closed with no extra tax added or a claim disallowed).
+* **TC 291 (Abatement of Prior Tax Assessment):** Reduces previously assessed tax (posts as a negative amount).
+* **TC 300 / TC 301:** Examination/audit tax assessment or abatement, when examination is involved.
+
+### 3. Outcome Codes (Follow the Adjustment)
+
+* **TC 971 (Notice):** Often follows an adjustment to show a notice (such as a CP21-series adjustment notice) was issued.
+* **TC 846 (Refund Issued):** Appears if the processed amendment results in an overpayment refund.
+* **Payment / Credit Codes (such as TC 670 or TC 610):** Appear if a payment was made with or after the filing.
+
+### Quick Mental Shortcut
+
+**977 (received/routed)** $\rightarrow$ **290/291 (tax changed or abated)** $\rightarrow$ **846 (refund out)** (if overpaid).
 
 
 
